@@ -1,0 +1,515 @@
+# Webber Agent Response
+
+## Message 1 - Human
+
+What's the latest news on NVIDIA
+
+---
+
+## Message 2 - AI
+
+### Tool Calls
+
+#### 1. `search_tool`
+
+- **query:** NVIDIA latest news
+
+#### 2. `search_tool`
+
+- **query:** NVIDIA news today Reuters
+
+#### 3. `search_tool`
+
+- **query:** site:nvidianews.nvidia.com latest announcements NVIDIA
+
+## Message 3 - Tool Response
+
+### Result 1: Nvidia: Latest news and insights | Network World
+
+- **URL:** https://www.networkworld.com/article/3562856/nvidia-latest-news-and-insights.html
+
+# Here’s what you need to know about the AI and processor giant’s latest product and company news.
+## Nvidia’s first exascale system is the 4th fastest supercomputer in the world
+November 17, 2025: The world’s fourth exascale supercomputer has arrived, pitting Nvidia’s proprietary chip technologies against the x86 systems that have dominated supercomputing for decades.
+
+### Nvidia touts next-gen quantum computing interconnects
+
+November 17, 2025: At this week’s Supercomputing Conference, Nvidia highlighted how it expects to accelerate computing to quantum processors in the future. [...] 
+## Nvidia to restart H20 exports to China, unveils new export-compliant GPU
+July 15, 2025: Nvidia will restart H20 AI chip sales to China and release a new GPU model compliant with export rules, a move that could impact global AI hardware strategies for enterprise IT teams. Nvidia has applied for US approval to resume sales and says that the government has indicated licenses will be granted and deliveries could begin soon. [...] 
+## Nvidia launches Blackwell GPU architecture
+March 18, 2024: Nvidia kicked off its GTC 2024 conference with the formal launch of Blackwell, its next-generation GPU architecture due at the end of the year. Blackwell uses a chiplet design, to a point. Whereas AMD’s designs have several chiplets, Blackwell has two very large dies that are tied together as one GPU with a high-speed interlink that operates at 10 terabytes per second, according to Ian Buck, vice president of HPC at Nvidia.
+
+### Result 2: Nvidia News, Reviews and Insights - Page 3 | Tom's Hardware
+
+- **URL:** https://www.tomshardware.com/uk/tag/nvidia/page/3
+
+# Nvidia
+## Latest about Nvidia
+### Nvidia revenue tops $96 billion as memory commitments soar to $160 billion
+Nvidia's Q2 FY2027 revenue tops $96 billion as the company commits to buy up to $160 billion worth of memory, increasing its total commitments to $279 billion ahead of a major demand bump.
+
+### Nvidia NVHBM promises 30% higher bandwidth, 15% lower power than commodity HBM4e
+
+By Jeffrey Kampman Published
+
+Nvidia has unveiled NVHBM, a custom high-bandwidth memory implementation that promises higher bandwidth and lower power for customers building chips within the NVLink Fusion partner program.
+
+### Result 3: NVIDIA - Company News & Updates
+
+- **URL:** https://nvida-press.com
+
+# Latest Press Releases - 2026
+## NVIDIA Rubin Platform Launches at CES 2026
+NVIDIA Rubin is now in full production, representing the successor to the record-breaking Blackwell architecture. The Rubin platform is NVIDIA's first extreme-codesigned, six-chip AI platform, with products available from partners in the second half of 2026.
+
+Cloud providers including AWS, Google Cloud, Microsoft, and OCI will deploy Rubin-based instances in 2026.
+
+### NVIDIA DLSS 4.5 Announced at CES
+
+January 2026 [...] NVIDIA unveiled DLSS 4.5 with 6X Dynamic Multi Frame Generation for GeForce RTX 50 Series GPUs, launching this Spring. Over 250 games and apps now support DLSS 4 with Multi Frame Generation, with more than 800 games featuring RTX technologies.
+
+### G-SYNC Pulsar Gaming Monitors Launch
+
+January 2026
+
+New G-SYNC Pulsar gaming monitors are now available, delivering next-generation display technology for immersive gaming experiences with enhanced motion clarity and responsiveness. [...] 
+
+## NVIDIA & Eli Lilly AI Co-Innovation Lab
+January 2026
+
+NVIDIA and Eli Lilly announced a first-of-its-kind AI co-innovation lab focused on applying AI to tackle enduring challenges in the pharmaceutical industry, accelerating drug discovery and development.
+
+### Earth-2 Climate AI Models Unveiled
+
+January 2026
+
+At the American Meteorological Society's Annual Meeting, NVIDIA unveiled the new Earth-2 family of open models, libraries, and frameworks for weather and climate AI applications.
+
+### Result 4: NVIDIA | Competitive Intelligence Insights - Nov 08, 2024
+
+- **URL:** https://rivalsense.co/intel/nvidia-latest-news-updates-nov-08-2024-release
+
+# NVIDIA
+## NVIDIA - Latest News and Updates
+* NVIDIA surpasses $3.6 trillion market value after Trump's win.
+* NVIDIA launched Project GR00T with new AI and simulation tools to advance humanoid robots, announced at the Conference for Robotic Learning in Munich.
+* On November 7, 2024, NVIDIA appointed Ellen Ochoa, former director of NASA’s Johnson Space Center, to its board of directors. [...] 
+* NVIDIA has upgraded its GeForce Now $9.99 tier to support 1440p and Ultrawide resolutions without increasing prices, but introduced a 100-hour play limit for its game streaming service.
+* On November 7, 2024, NVIDIA released AI reference architectures for enterprise-class hardware, using their servers and networking technologies to support deployments from 32 to 1,024 GPUs.
+🔓 Unlock more insights [...] 🔓 Unlock more insights
+* NVIDIA plans to enter the high-end consumer CPU market in 2025 by partnering with MediaTek to develop AI PCs featuring Arm-based processors and Blackwell GPUs.
+* NVIDIA is reportedly launching its GeForce RTX 50 'Blackwell' gaming GPUs soon, according to leaker Kopite7kimi.
+* Rackspace Technology launched an on-demand GPU-as-a-Service using NVIDIA's new server classes, including the NVIDIA H100 Tensor Core GPU, to enhance AI infrastructure performance and reliability.
+
+### Result 5: Nvidia News & Updates: Driving AI, Gaming, and Future Tech
+
+- **URL:** http://www.devifyblog.com/blog/nvidia-news-ai-gaming-tech-updates
+
+# Recent Breakthroughs and Strategic Announcements
+The pace of innovation at Nvidia is relentless. Key recent Nvidia news items include:
+1. Blackwell Platform Unveiling: The Blackwell architecture (B200 GPU, GB200 Superchip) represents a monumental leap in AI computing, promising unprecedented performance and efficiency for training trillion-parameter models. This announcement at GTC 2024 sent clear signals about the future direction of AI hardware.
+
+---
+
+## Message 4 - Tool Response
+
+### Result 1: NVIDIA Stock (NVDA) News Today: What’s Moving the Shares on Dec. 24, 2025 — China H200 Exports, Analyst Forecasts, and Key Levels to Watch
+
+- **URL:** https://ts2.tech/en/nvidia-stock-nvda-news-today-whats-moving-the-shares-on-dec-24-2025-china-h200-exports-analyst-forecasts-and-key-levels-to-watch
+
+# Why NVIDIA stock is in the spotlight on Christmas Eve
+At the same time, Reuters notes the “Santa Claus rally” window is beginning—an often-cited seasonal stretch that can influence short-term sentiment and positioning into year-end. Reuters
+
+## The biggest NVDA catalyst: H200 shipments to China and the approval gauntlet
+
+The most market-relevant NVIDIA storyline into year-end is the renewed possibility of shipping H200 AI chips to China, following a major policy shift. [...] 
+
+## Reuters: Nvidia targets mid-February H200 shipments — but Beijing still must approve
+Reuters reported that Nvidia has told Chinese clients it aims to begin shipping H200 chips to China before the Lunar New Year holiday in mid-February. Initial shipments are expected to come from existing stock, totaling 5,000 to 10,000 chip modules—equivalent to about 40,000 to 80,000 H200 chips, according to sources cited in the report. [...] Critically, Reuters emphasized that “significant uncertainty remains” because Beijing has not yet approved purchases, and timelines could shift with government decisions. Reuters+1
+
+### The fee, the politics, and the policy reversal
+
+In the same Reuters reporting, the move is framed as a major reversal from the prior U.S. approach: the Trump administration would allow H200 exports with the U.S. government collecting a 25% fee.
+
+### Result 2: Nvidia (NVDA) News Today – November 22, 2025: Wall Street Upgrades, China H200 Review and Renewed AI Bubble Jitters
+
+- **URL:** https://ts2.tech/en/nvidia-nvda-news-today-november-22-2025-wall-street-upgrades-china-h200-review-and-renewed-ai-bubble-jitters
+
+# Nvidia (NVDA) News Today – November 22, 2025: Wall Street Upgrades, China H200 Review and Renewed AI Bubble Jitters
+## Nvidia stock today: NVDA holds near $179 after a wild AI week
+Despite November weakness — Nvidia shares are down almost 8% this month but still up more than 36% in 2025, according to Reuters — the company remains one of the market’s giants, with an equity value a little above $4.3–4.4 trillion and about 24.3 billion shares outstanding. [...] Valuation is still rich. MarketBeat data pegs Nvidia’s trailing P/E around 51, while AInvest calculates about 44.5x based on slightly different inputs; Reuters estimates a forward P/E near 28.4, still a premium to the semiconductor industry average around the low‑30s.
+
+## Earnings recap: record Q3 numbers and a massive AI pipeline
+
+Nvidia’s dominant position in AI infrastructure is the core reason NVDA keeps commanding those premiums. [...] 
+## Washington’s wildcard: H200 exports to China back on the table
+Reuters reports that the Trump administration is considering allowing Nvidia to resume sales of its high‑end H200 AI chips to China, reversing earlier curbs that essentially wiped out Nvidia’s China data‑center business. The Commerce Department is reviewing a change to its policy of barring these exports; officials stress that plans could still change, and no final decision has been announced.
+
+### Result 3: Nvidia Posts Record Results as Board Rules Out Huang's Return | World News Today
+
+- **URL:** https://world-news-today.onrender.com/articles/nvidia-record-results-board-rules-out-huang-return-november-17.html
+
+# Nvidia Posts Record Results as Board Rules Out Huang's Return
+Nvidia reported quarterly revenue of $115.8 billion, more than double a year earlier, in its first results since co-founder Jensen Huang resigned as chief executive — and its board used the same day to say it does not intend to bring him back. Shares in the company rose about 4% in extended trading after it forecast fourth-quarter revenue above Wall Street targets, Reuters reported.
+
+The numbers, for the fiscal third quarter ended 25 October, were emphatic. [...] Prediction market Kalshi put the odds at 25% that Rene Haas, chief executive of chip company Arm and a former Nvidia executive, would become chief executive, 17% for Ian Buck, who joined Kress on the call, and 9% for Huang himself. Until a permanent chief executive is named, Nvidia — and by extension much of the AI industry — is, in the words of Reuters Breakingviews, stuck in purgatory.
+
+The other half of Tuesday's news was governance. [...] It is a bet on who runs the company that supplies it, on how Washington polices its most strategic technology, and on whether the industry's fastest-growing customers can keep paying for the chips they are buying. Tuesday's numbers were astonishingly good. The questions around them are not going away.
+
+Source: Reuters — Nvidia leaves the AI trade hanging in purgatory (Breakingviews)
+
+Tags: nvidia jensen-huang a
+
+### Result 4: nvidia news today march 13 2026 reuters
+
+- **URL:** https://www.instagram.com/popular/nvidia-news-today-march-13-2026-reuters
+
+# nvidia news today march 13 2026 reuters
+## Posts
+### @hubglobalheadline
+The Trump administration is willing to allow ByteDance to buy Nvidia’s powerful H200 chips, but there’s a catch. Nvidia is currently negotiating the "Know Your Customer" conditions, warning that if the rules aren't "commercially practical," China will simply turn to foreign alternatives. Do you think we should be selling our best AI tech to ByteDance at all? 🏛️🛰️
+- Plays: 298
+### @grid7tech
+
+🌐 NVIDIA NEARS BYTEDANCE DEAL! [...] 📖 THE FULL STORY:
+The US government is signaled a potential license approval for NVIDIA to sell its H200 AI chips to ByteDance, the owner of TikTok. This move follows a trade truce but comes with major strings attached, including rigorous 'Know Your Customer' protocols. NVIDIA must prove that these chips will only be used for commercial AI and not for military research. Lawmakers remain divided on whether this shift strengthens or weakens national security in the global AI race. [...] 
+### @ainewsbooks
+Breaking news shaking the AI world: China's DeepSeek just trained its next powerhouse model on Nvidia's top-tier Blackwell chips—despite strict US export bans! 🚨 A Trump admin official calls it a potential violation. How did they get them? Smuggling? Loopholes? Inner Mongolia data center vibes...
+US vs China AI race just got spicier. Nvidia stock watching closely 👀
+#DeepSeek #nvidia #blackwell #AI #chinatown #exportcontrols #techwar #NVDA #China #artificialintelligence
+
+### Result 5: NVIDIA Stock News Today (Dec. 12, 2025): NVDA Holds Near $181 as AI “Bubble” Fears Collide With Blackwell Growth Forecasts
+
+- **URL:** https://ts2.tech/en/nvidia-stock-news-today-dec-12-2025-nvda-holds-near-181-as-ai-bubble-fears-collide-with-blackwell-growth-forecasts
+
+# The “AI bubble” debate is back—and NVIDIA is at the center of it
+At the same time, Reuters’ separate market analysis emphasized that many investors remain bullish long-term, even while acknowledging the sector’s vulnerability to “bubble” framing when high-profile companies wobble.
+
+Bottom line: Today’s NVDA trade is less about one datapoint and more about whether investors believe the AI build-out is entering a “prove it” phase—where returns and efficiency matter as much as raw demand. [...] 
+
+# Geopolitics is a live variable again: China exports and Washington scrutiny
+## Trump approval for H200 exports to China—and the backlash
+This week’s most material geopolitical swing factor for NVIDIA has been the U.S. stance on China shipments of advanced AI chips.
+
+Reuters reported that President Donald Trump approved sales of NVIDIA’s H200 chips to China under conditions that include a 25% fee, and said AMD and Intel would receive approvals for similar chips as well. [...] 
+## Warren calls for Jensen Huang to testify
+Reuters also reported that Senator Elizabeth Warren called for NVIDIA CEO Jensen Huang (and Commerce Secretary Howard Lutnick) to testify after the administration’s approval, raising national security concerns and highlighting parallel law-enforcement actions against alleged chip smuggling.
+
+NVIDIA’s stance, per Reuters: Chinese sales are a small share of advanced chip distribution and licenses are still required.
+
+---
+
+## Message 5 - Tool Response
+
+### Result 1: Latest News | NVIDIA Newsroom
+
+- **URL:** https://nvidianews.nvidia.com/news/latest?search=MDPI
+
+# Latest News
+## NVIDIA Announces New Planned Investments in Korean Startups at the MSIT-NVIDIA AI Startup Partnership Forum
+
+
+### Result 2: Latest News | NVIDIA Newsroom
+
+- **URL:** https://nvidianews.nvidia.com/news/latest?pStoreID=hp_education&page=181
+
+# Latest News
+## Firebird Launches CIS Region’s Largest AI Factory in Armenia
+
+
+### Result 3: Latest News | NVIDIA Newsroom
+
+- **URL:** https://nvidianews.nvidia.com/news/latest?pStoreID=hp_education&page=72
+
+# Latest News
+## [NVI
+
+
+### Result 4: Latest News | NVIDIA Newsroom
+
+- **URL:** https://nvidianews.nvidia.com/news/latest?page=93
+
+# Latest News
+## [GeForce NOW Sets Sail With ‘Path of Exile: Curse of the Allflame’ Joining the Cloud](
+
+
+### Result 5: Latest News | NVIDIA Newsroom
+
+- **URL:** https://nvidianews.nvidia.com/news/latest?bcsi-ac-cde40c890bd19f3d=2719301D00000002CmbBWqMSda7xwyAwgXcn5291stZEPwAAAgAAAFjf7QCEAwAAkwEAAHw0GQA%3D&page=63
+
+# Latest News
+## Media Contacts
+
+
+---
+
+## Message 6 - AI
+
+### Tool Calls
+
+#### 1. `search_tool`
+
+- **query:** site:nvidianews.nvidia.com NVIDIA Rubin CES 2026 DLSS 4.5
+
+#### 2. `search_tool`
+
+- **query:** Reuters NVIDIA H200 China exports 25% fee latest 2026
+
+#### 3. `search_tool`
+
+- **query:** site:nvidianews.nvidia.com NVIDIA latest news 2026 Korean startups Eli Lilly Earth-2
+
+## Message 7 - Tool Response
+
+### Result 1: CES 2026 News | NVIDIA Newsroom
+
+- **URL:** http://nvidianews.nvidia.com/online-press-kit/ces-2026-news
+
+# CES 2026 News
+## Images [...] 
+NVIDIA Alpamayo
+
+##### NVIDIA Alpamayo
+
+Global Partners Adopt NVIDIA Physical AI
+
+##### Global Partners Adopt NVIDIA Physical AI Image courtesy of Caterpillar (top left), LEM Surgical (top right), AGIBOT (bottom left), Franka Robotics (bottom right).
+
+NVIDIA Inference Context Memory Storage Platform
+
+##### NVIDIA Inference Context Memory Storage Platform
+
+NVIDIA Rubin Platform
+
+##### NVIDIA Rubin Platform
+
+NVIDIA Live at CES With CEO Jensen Huang [...] 
+
+##### NVIDIA Live at CES With CEO Jensen Huang
+
+NVIDIA CEO Jensen Huang Presents Open Model Ecosystem
+
+##### NVIDIA CEO Jensen Huang Presents Open Model Ecosystem
+
+NVIDIA CEO Jensen Huang Unveils Rubin Platform
+
+##### NVIDIA CEO Jensen Huang Unveils Rubin Platform
+
+## Slide Deck
+
+NVIDIA Live at CES 2026 Keynote Deck
+
+##### NVIDIA Live at CES 2026 Keynote Deck
+
+## Media Contacts
+
+## Media Contacts
+
+Global contacts for media inquiries.
+
+## Stay Informed
+
+Newsroom updates delivered to your inbox.
+
+### Result 2: News Archive | NVIDIA Newsroom
+
+- **URL:** https://nvidianews.nvidia.com/news/nvidia-reports-financial-results-for-fourth-quarter-and-fiscal-year-2009?page=5
+
+# News Archive
+## Media Contacts
+
+
+### Result 3: https://nvidianews.nvidia.com/helper-search-news?ct=releases&page=1&q=0%5D..
+
+- **URL:** https://nvidianews.nvidia.com/helper-search-news?ct=releases&page=1&q=0%5D..
+
+Read Press Release NVIDIA Introduces DSX POD AI Factories to Accelerate Europe’s Infrastructure Deployment October 21, 2026 NVIDIA today introduced DSX POD, a reference design for complete NVIDIA Vera Rubin AI factories built by partners inside modular containers, integrated and validated before ... Read Press Release Dial Up the Cloud: NVIDIA DLSS 4.5 Controls Arrive on GeForce NOW October 15, 2026 Dial in the next gaming session this GFN Thursday. [...] New NVIDIA DLSS 4.5 controls give GeForce NOW members more choice over how supported games look and perform in the cloud, even ... Read Blog
+
+### Result 4: News Archive | NVIDIA Newsroom
+
+- **URL:** https://nvidianews.nvidia.com/news/nvidia-announces-fi?page=29
+
+# News Archive
+## Media Contacts
+
+
+### Result 5: News Archive | NVIDIA Newsroom
+
+- **URL:** https://nvidianews.nvidia.com/news/nvidia-announces-jetson-nano-99-tiny-yet-mighty-?page=11
+
+# News Archive
+## Media Contacts
+
+
+---
+
+## Message 8 - Tool Response
+
+### Result 1: NVIDIA H200 중국 재진입: 2026 AI 칩 시장과 수출통제
+
+- **URL:** https://royzero.tistory.com/entry/nvidia-h200-china-export-controls-2026
+
+# Royfactory
+## NVIDIA H200 중국 재진입: 2026 AI 칩 시장과 수출통제
+### TL;DR
+- 미국은 NVIDIA의 H200을 "승인된 중국 고객"에 한해 수출 허용하면서, 판매에 25% 수수료(세금 형태)와 미국 내 보안 심사 절차를 붙였다. (Reuters)
+- 로이터는 중국 고객들이 2026년 인도분으로 H200을 200만 개 이상 주문했고, NVIDIA는 재고(약 70만 개)를 보유한 것으로 전했다. (Reuters)
+- NVIDIA는 중국 정부 승인 여부에 따라 H200을 2026-02 중순부터 출하하는 방안을 추진 중인 것으로 보도됐다. (Reuters)
+- 이 이슈는 "기술(칩 성능)"보다 "정책(수출통제)·공급망(생산/검수/경로)"이 AI 인프라를 좌우하는 전형 사례다. (Reuters) [...] 
+
+## 1) 이번 뉴스의 핵심: ‘투자 발표’라기보다 ‘정책+공급망 재설계’
+## 본문
+
+사용자 요약에서 "대규모 투자"로 표현됐지만, 확인 가능한 공개 보도에서 핵심은 (1) H200의 제한적 대중국 수출 허용, (2) 25% 수수료와 미국 내 보안 심사, (3) 중국 수요에 맞춘 생산 확대(증산) 시그널이다. (Reuters)
+
+로이터에 따르면 트럼프 대통령은 H200을 중국으로 수출하도록 허용하되, 해당 판매에 25% 수수료를 부과한다고 밝혔고(세부는 상무부가 확정), 칩이 대만에서 미국으로 들어와 보안 심사를 받은 뒤 중국으로 재수출되는 방식이 언급됐다. 또한 NVIDIA도 "승인된 상업 고객"에 한정한 수출이 미국의 AI 리드와 안보 간 균형이라는 취지로 입장을 냈다. (Reuters) [...] 
+## 결론 (요약 정리)
+- 이번 이슈의 본질은 "대규모 투자 발표"보다 H200의 제한적 대중 수출 재개와 그 조건(25% 수수료·미국 보안 심사·승인 고객)이다. (Reuters)
+- 중국 측 승인 여부가 실제 출하의 핵심 변수로 보도됐고, 동시에 NVIDIA는 TSMC 증산 논의를 통해 공급망을 맞추려는 움직임이 포착됐다. (Reuters)
+- 시장 규모 수치는 정의에 따라 달라지지만, 주문/출하/승인처럼 운영 지표가 2026년 AI 인프라 전략을 좌우한다. (Reuters)
+추천 해시태그:  
+#NVIDIA #H200 #AIChips #ChinaAI #ExportControls #BIS #TSMC #DataCenter #GPUCluster #SupplyChain #Hopper #SemiconductorPolicy
+
+추천 slug:  
+nvidia-h200-china-export-controls-2026
+
+### Result 2: nvidia h200 china approval reuters march 18 2026
+
+- **URL:** https://www.instagram.com/popular/nvidia-h200-china-approval-reuters-march-18-2026
+
+# nvidia h200 china approval reuters march 18 2026
+## Posts
+### @ozor.news
+At the GTC 2026 conference, Nvidia CEO Jensen Huang announced the official restart of H200 AI chip exports to China following a historic "revenue-sharing" agreement with the U.S. government. Under this strategic pivot by the Trump administration, Nvidia will pay a 25% "cut" of all sales proceeds directly to the U.S. Treasury in exchange for bypassing previous export bans.
+
+### Result 3: Nvidia's Reopened China H200 Exports: A Strategic Catalyst for AI Growth and Valuation Justification | AInvest
+
+- **URL:** https://www.ainvest.com/news/nvidia-reopened-china-h200-exports-strategic-catalyst-ai-growth-valuation-justification-2512
+
+Catch pre-market movers with AI signals.
+
+# Nvidia's Reopened China H200 Exports: A Strategic Catalyst for AI Growth and Valuation Justification
+
+en_Amelia
+en_archer
+- NvidiaNVDA-- resumes H200 AI chip exports to China under Trump’s 25% fee policy, boosting stock 1% as demand for advanced AI hardware remains strong.
+- Initial orders of 5,000–10,000 systems (40,000–80,000 chips) expected by mid-2026, potentially adding $1–2B in revenue despite the U.S. fee. [...] 
+## Financial Impact: Revenue and Margins
+The financial implications of the H200 export resumption are twofold. First, the influx of Chinese orders could accelerate revenue growth in 2026. If Nvidia ships 40,000 to 80,000 chips by mid-2026, as reported by Reuters, this could contribute $1 to $2 billion in revenue, net of the 25% fee. Second, the company's production plans to scale H200 output in Q2 2026 signal confidence in sustained demand, further reinforcing its long-term revenue visibility.
+
+### Result 4: Nvidia sounds out TSMC on new H200 chip order as China demand jumps — Reuters
+
+- **URL:** https://theedgemalaysia.com/node/787741
+
+# Chinese tech giants drive demand
+ByteDance plans to spend about 100 billion yuan on Nvidia's chips in 2026, up from roughly 85 billion yuan in 2025, if China allows H200 sales, the South China Morning Post reported on Wednesday, citing sources.
+
+### Regulatory uncertainty persists
+
+The planned shipments follow Trump's decision earlier this month to allow H200 sales to China with a 25% fee, reversing the Biden administration's ban on advanced AI chip exports to China.
+
+### Result 5: Trump Opens Nvidia China H200 Exports With 25% Fee - AI CERTs News
+
+- **URL:** https://www.aicerts.ai/news/trump-opens-nvidia-china-h200-exports-with-25-fee
+
+# Revenue Surcharge Mechanics Details
+Unlike traditional tariffs, the new fee targets revenue, not import value. In contrast, legal scholars question whether the executive branch can impose such an export levy unilaterally. Furthermore, companies must decide who ultimately absorbs the 25 percent cost. Reuters sources suggest Nvidia may pass most of it to Chinese buyers. [...] 
+# Commercial Outlook Scenarios Ahead
+Brokerage notes suggest mid-February 2026 could mark the first batch departures. Reuters cites inventory sufficient for 5,000 to 10,000 HGX systems. That equals roughly 40,000 to 80,000 H200 chips, depending on board configuration. Moreover, analysts estimate the tranche could add one to two billion dollars in revenue.
+
+---
+
+## Message 9 - Tool Response
+
+### Result 1: News Archive | NVIDIA Newsroom
+
+- **URL:** https://nvidianews.nvidia.com/news/q3-fiscal-2026-financial-results
+
+# Practice Makes Precise: At CoRL, NVIDIA and Partners Reveal How Robots Rehearse Delicate Work in Simulation
+November 09, 2026
+
+### NVIDIA Announces New Planned Investments in Korean Startups at the MSIT-NVIDIA AI Startup Partnership Forum
+
+Korea’s Ministry of Science and ICT and NVIDIA hosted the MSIT-NVIDIA AI Startup Partnership Forum at COEX. Ryu Je-myung, vice minister of science and ICT, joined NVIDIA leaders to meet with over 20 Korean startups across foundation models, physical ...
+
+Read Blog
+
+November 08, 2026 [...] 
+
+### Korea Advances Physical AI Across Industries With NVIDIA
+
+Tapping into the country’s strengths in manufacturing and engineering, NVIDIA is helping advance Korea’s physical AI ecosystem. The country’s industry leaders are applying accelerated computing, AI and simulation to everything from semiconductor ...
+
+Read Blog
+
+November 08, 2026
+
+### Result 2: Climate Tech Companies Adopt NVIDIA Earth-2 for High-Resolution, Energy-Efficient, More Accurate Weather Predictions and Disaster Preparedness | NVIDIA Newsroom
+
+- **URL:** https://nvidianews.nvidia.com/news/nvidia-earth-2-climate-tech-weather-prediction-disaster-preparedness
+
+Ecosystem Support  
+Industry-leading climate tech companies including AI company G42, JBA Risk Management, Spire and others are using the blueprint to develop unique AI-augmented solutions.
+
+When combined with proprietary enterprise data in the $20 billion climate tech industry, the NVIDIA Earth-2 platform helps developers build solutions that deliver warnings and updated forecasts in seconds rather than minutes or hours with traditional CPU-driven modeling. [...] Groundbreaking Generative AI for Climate Tech  
+The Earth-2 platform offers tools, microservices and an array of state-of-the-art AI weather models for visualizing and simulating the globe.
+
+CorrDiff, part of the Omniverse Blueprint, is available as an NVIDIA NIM microservice. Compared with CPUs, it can be 500x faster and 10,000x more energy-efficient in delivering high-resolution numerical weather predictions. [...] Tomorrow.io contributed its near-real-time proprietary satellite data to help create an NVIDIA digital twin of Earth for next-generation AI model training, inference and reinforcement.
+
+A key component of the new blueprint is NVIDIA Omniverse™, a platform for developing OpenUSD-based 3D workflows and applications. The Omniverse Blueprint for Earth-2 showcases
+
+### Result 3: NVIDIA Announces Digital Twin Platform for Scientific Computing | NVIDIA Newsroom
+
+- **URL:** https://nvidianews.nvidia.com/news/nvidia-announces-digital-twin-platform-for-scientific-computing
+
+NVIDIA FourCastNet  
+Fourier neural operators and transformers enable the NVIDIA FourCastNet physics-ML model, trained on 10TB of Earth system data. As a step toward Earth-2 – the system announced by NVIDIA CEO Jensen Huang to create a digital twin of Earth in Omniverse – FourCastNet emulates and predicts the behavior and risks of extreme weather events such as hurricanes and atmospheric rivers with greater confidence and up to 45,000x faster. [...] “Digital twins allow researchers and decision-makers to interact with data and rapidly explore what-if scenarios, which are nearly impossible with traditional modeling techniques because they’re expensive and time consuming,” said Karthik Kashinath, senior developer technology scientist and engineer at NVIDIA. “Central to Earth-2, NVIDIA’s FourCastNet enables the development of Earth’s digital twin by emulating the physics and dynamics of global weather faster and more accurately.”
+
+### Result 4: NVIDIA Announces Earth Climate Digital Twin | NVIDIA Newsroom
+
+- **URL:** https://nvidianews.nvidia.com/news/nvidia-announces-earth-climate-digital-twin?ref=blog.simmons.systems
+
+# NVIDIA Announces Earth Climate Digital Twin
+Part of the NVIDIA CUDA-X™ microservices, announced separately today, Earth-2’s new cloud APIs on NVIDIA DGX Cloud™ allow virtually any user to create AI-powered emulations to speed delivery of interactive, high-resolution simulations ranging from the global atmosphere and local cloud cover to typhoons and turbulence. [...] Earth-2’s APIs offer AI models and employ a new NVIDIA generative AI model called CorrDiff, using state-of-the-art diffusion modeling, that generates 12.5x higher resolution images than current numerical models 1,000x faster and 3,000x more energy efficiently. It corrects inaccuracies of coarse-resolution forecasts and synthesizes metrics critical to decision-making. [...] Other early adopters of Earth-2 APIs include weather analytics platform companies like Spire and Meteomatics, which can build on their proprietary data sources and data assimilation to produce accurate forecasts, as well as startups Tomorrow.io, north.io and ClimaSens, which are exploring new solutions for climate tech applications.
+
+NVIDIA DGX Cloud-Powered Compute  
+Earth-2 APIs use DGX Cloud to provide full-stack acceleration for climate and weather solutions.
+
+### Result 5: News Archive | NVIDIA Newsroom
+
+- **URL:** https://nvidianews.nvidia.com/news/nvidia-announces-dgx-h100-systems-%E2%80%93-world%E2%80%99s-most-advanced-enterprise-ai-infrastructure
+
+# NVIDIA Announces New Planned Investments in Korean Startups at the MSIT-NVIDIA AI Startup Partnership Forum
+November 08, 2026
+
+### Korea Advances Physical AI Across Industries With NVIDIA
+
+Tapping into the country’s strengths in manufacturing and engineering, NVIDIA is helping advance Korea’s physical AI ecosystem. The country’s industry leaders are applying accelerated computing, AI and simulation to everything from semiconductor ...
+
+Read Blog
+* 1
+* 2
+* 3
+* 4
+* 5
+* 6
+* ... 516
+* Next
+* Last
+
+---
+
+## Message 10 - AI
+
+Based on the supplied search results, NVIDIA’s most recent developments center on AI infrastructure, physical AI, and China-related chip policy:
+
+- **Robotics and simulation:** The newest NVIDIA Newsroom snippet is dated **November 9, 2026** and describes NVIDIA and partners using simulation to train robots for delicate tasks at CoRL.
+- **Expansion in South Korea:** NVIDIA announced planned investments in more than 20 Korean startups following an AI Startup Partnership Forum with South Korea’s Ministry of Science and ICT. Related announcements highlight physical-AI adoption in manufacturing, semiconductors, and other industries.
+- **Rubin and next-generation AI technology:** NVIDIA’s [CES 2026 press kit](http://nvidianews.nvidia.com/online-press-kit/ces-2026-news) features the **Rubin platform**, Alpamayo, an inference-context-memory storage platform, open models, and physical-AI partnerships. Rubin is positioned as the successor to Blackwell.
+- **H200 exports to China:** Reports citing Reuters say the U.S. government conditionally allowed H200 sales to approved Chinese customers, subject to a **25% fee and security review**. Shipment plans still depended on Chinese approval, making this a conditional reopening rather than an unrestricted return to the Chinese market. [The Edge’s Reuters-based report](https://theedgemalaysia.com/node/787741) also mentions rising Chinese demand and potential additional TSMC production.
+- **Gaming and cloud:** NVIDIA announced DLSS 4.5 at CES, while a later Newsroom search result says DLSS 4.5 controls were added to GeForce NOW.
+
+**Caution:** The results contain inconsistent or potentially misindexed future dates, secondary reports, and low-quality domains. In particular, a claim that Jensen Huang resigned and that NVIDIA reported a $115.8 billion quarter appears only on an unreliable aggregator and should not be treated as verified. The official NVIDIA Newsroom items are the strongest sources here.
+
+---
